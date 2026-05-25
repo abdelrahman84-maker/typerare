@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Confirmed — TypeRare.eg</title>
+    <link rel="stylesheet" href="TRAUMA.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <script src="page-transition.js" defer></script>
+    <style>
+      .success-page {
+        background: #0a0a0c;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+        font-family: "Montserrat", sans-serif;
+        text-align: center;
+      }
+      .success-main {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 4rem 1.5rem;
+      }
+      .success-card {
+        background: rgba(255, 255, 255, 0.02);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        max-width: 600px;
+        width: 100%;
+        padding: 3rem 2rem;
+        position: relative;
+        animation: cardReveal 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+      }
+      @keyframes cardReveal {
+        from {
+          opacity: 0;
+          transform: translateY(30px) scale(0.95);
+          filter: blur(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+          filter: blur(0);
+        }
+      }
+      .check-icon {
+        font-size: 4rem;
+        color: #80ff80;
+        margin-bottom: 1.5rem;
+        text-shadow: 0 0 20px rgba(128, 255, 128, 0.3);
+      }
+      .order-id {
+        font-size: 0.8rem;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.4);
+        margin-bottom: 0.5rem;
+      }
+      h1 {
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        margin-bottom: 1rem;
+        font-weight: 900;
+      }
+      .summary-box {
+        margin: 2rem 0;
+        padding: 1.5rem;
+        background: rgba(255, 255, 255, 0.03);
+        text-align: left;
+        border-left: 2px solid white;
+      }
+      .summary-item {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.9rem;
+        margin-bottom: 0.5rem;
+        opacity: 0.8;
+      }
+      .summary-total {
+        margin-top: 1rem;
+        padding-top: 1rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        display: flex;
+        justify-content: space-between;
+        font-weight: 900;
+        font-size: 1.1rem;
+      }
+      .success-socials {
+        display: flex;
+        justify-content: center;
+        gap: 1.5rem;
+        margin: 2rem 0;
+      }
+      .success-social-icon {
+        color: white;
+        opacity: 0.5;
+        font-size: 1.2rem;
+        transition: 0.3s;
+      }
+      .success-social-icon:hover {
+        opacity: 1;
+        transform: translateY(-3px);
+      }
+    </style>
+  </head>
+  <body class="success-page">
+    <main class="success-main">
+      <div class="success-card">
+        <div class="check-icon">✓</div>
+        <div id="order-id-label" class="order-id">Order ID: #TR-XXXX</div>
+        <h1>Order Received</h1>
+        <p style="opacity: 0.6; line-height: 1.6">
+          We've received your order, <span id="customer-name">Customer</span>.
+          We will contact you shortly via phone to confirm delivery.
+        </p>
+
+        <div class="summary-box" id="summary-box">
+          <!-- Summary items will be injected here -->
+        </div>
+
+        <div class="success-socials">
+          <a
+            href="https://instagram.com/typerare.eg"
+            target="_blank"
+            class="success-social-icon"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a
+            href="https://tiktok.com/@typerare.eg"
+            target="_blank"
+            class="success-social-icon"
+            ><i class="fab fa-tiktok"></i
+          ></a>
+        </div>
+
+        <a
+          href="index.html"
+          class="home-btn"
+          style="text-decoration: none; display: inline-block"
+          >CONTINUE SHOPPING</a
+        >
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <div class="footer-logo-row">
+            <img src="tr new final logo.png" alt="TypeRare" class="footer-logo" />
+            <img src="tr pyramid.png" alt="TypeRare pyramid logo" class="footer-logo footer-logo--pyramid footer-logo--pyramid-tight" />
+            <img src="tr skull 2.png" alt="TypeRare skull logo" class="footer-logo footer-logo--skull" />
+          </div>
+          <p>
+            Rare pieces for every rare type. Defining the next generation of
+            streetwear.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>Brand</h4>
+          <ul>
+            <li><a href="our-story.html">Our Story</a></li>
+            <li><a href="products.html">All Merch</a></li>
+            <li>
+              <a href="index.html#home-page" class="quiz-trigger"
+                >Your Type Products</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="legal.html#shipping">Shipping Info</a></li>
+            <li><a href="legal.html#returns">Returns</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Stay Rare</h4>
+          <p>Get early access to drops.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Email Address" required />
+            <button type="submit" class="newsletter-btn">JOIN</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 TypeRare.eg — All Rights Reserved.</p>
+        <div class="social-icons">
+          <a
+            href="https://instagram.com/typerare.eg"
+            class="social-icon instagram"
+            target="_blank"
+          >
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a
+            href="https://tiktok.com/@typerare.eg"
+            class="social-icon tiktok"
+            target="_blank"
+          >
+            <i class="fab fa-tiktok"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const dataRaw = localStorage.getItem("typerare_last_order");
+        if (!dataRaw) return;
+
+        const data = JSON.parse(dataRaw);
+        document.getElementById("order-id-label").textContent =
+          "Order ID: #" + data.orderId;
+        document.getElementById("customer-name").textContent = data.name;
+
+        const box = document.getElementById("summary-box");
+        let itemsHtml = (data.items || [])
+          .map(
+            (item) => `
+                <div class="summary-item">
+                    <span>${item.name}${item.size ? " (" + item.size + ")" : ""} x ${item.quantity}</span>
+                    <span>EGP ${item.price * item.quantity}</span>
+                </div>
+            `,
+          )
+          .join("");
+
+        itemsHtml += `
+                <div class="summary-total">
+                    <span>TOTAL AMOUNT</span>
+                    <span>EGP ${data.total}</span>
+                </div>
+            `;
+        box.innerHTML = itemsHtml;
+
+        // Optional: Clear after some time or keep it for the session
+        // localStorage.removeItem("typerare_last_order");
+      });
+    </script>
+  </body>
+</html>

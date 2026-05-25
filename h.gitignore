@@ -1,0 +1,5 @@
+node_modules
+git add .
+git config --global user.name "abdelrahman"
+git config --global user.email "abdelrahmany84@gmail.com"
+git commit -m "first upload"
