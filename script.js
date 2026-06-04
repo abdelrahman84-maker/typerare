@@ -15,8 +15,17 @@ function initHomeMerch() {
           id: "cairo-tower-tee-01",
           name: "Cairo Tower Tee",
           price: 480,
-          image: "cairo-tower.png",
+          image: "cairo tower tee 1.png",
+          hoverImage: "cairo-tower.png",
           objectPosition: "center bottom",
+          sizes: ["S", "M", "L", "XL"],
+        },
+        {
+          id: "wrld-tee-01",
+          name: "Egypt World Cup",
+          price: 480,
+          image: "wrld tee.png",
+          hoverImage: "wrld tee details.png",
           sizes: ["S", "M", "L", "XL"],
         },
         {
@@ -25,6 +34,14 @@ function initHomeMerch() {
           price: 280,
           image: "RARE CAP.png",
           sizes: ["One Size"],
+        },
+        {
+          id: "typerare-polo-01",
+          name: "TypeRare Polo",
+          price: 520,
+          image: "black tr polo.jpg",
+          hoverImage: "tr embr.png",
+          sizes: ["S", "M", "L", "XL"],
         },
       ];
 

@@ -18,7 +18,8 @@
       id: "cairo-tower-tee-01",
       name: "Cairo Tower Tee",
       price: 480,
-      image: "cairo-tower.png",
+      image: "cairo tower tee 1.png",
+      hoverImage: "cairo-tower.png",
       objectPosition: "center bottom",
       sizes: ["S", "M", "L", "XL"],
       type: "Type 02 — Frame",
@@ -33,12 +34,48 @@
       ],
     },
     {
+      id: "wrld-tee-01",
+      name: "Egypt World Cup",
+      price: 480,
+      image: "wrld tee.png",
+      hoverImage: "wrld tee details.png",
+      sizes: ["S", "M", "L", "XL"],
+      type: "Type 01 — Core",
+      tagline: "Built for another world.",
+      description:
+        "The WRLD Tee is a statement piece from the TypeRare Collection 01. Heavy cotton, clean construction, made for those who move different.",
+      details: [
+        "100% heavyweight cotton",
+        "Oversized streetwear fit",
+        "WRLD graphic",
+        "Ships from Egypt",
+      ],
+    },
+    {
       id: "cap-01",
       name: "Rare Cap",
       price: 280,
       image: "RARE CAP.png",
       sizes: ["One Size"],
       type: "Type 03 — Void",
+    },
+    {
+      id: "typerare-polo-01",
+      name: "TypeRare Polo",
+      price: 520,
+      image: "black tr polo.jpg",
+      hoverImage: "tr embr.png",
+      sizes: ["S", "M", "L", "XL"],
+      type: "Type 02 — Frame",
+      tagline: "Elevated basics. Rare finish.",
+      description:
+        "The TypeRare Polo brings structure to the streets. Clean lines, premium cotton, built for those who keep it sharp without trying too hard.",
+      details: [
+        "100% premium cotton",
+        "Regular fit with subtle oversized cut",
+        "TypeRare embroidered logo",
+        "Ships from Egypt",
+      ],
     },
   ];
 
