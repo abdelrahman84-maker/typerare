@@ -33,32 +33,8 @@
             <li><a href="index.html">Home</a></li>
             <li><a href="products.html">Shop All</a></li>
             <li><a href="our-story.html" aria-current="page">Our Story</a></li>
-            <li class="nav-types-li">
-              <button type="button" class="nav-types-trigger" aria-expanded="false" aria-haspopup="true">
-                Types <svg class="nav-types-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </button>
-              <div class="nav-types-dropdown" role="menu">
-                <a href="sigma.html" class="nav-type-item" role="menuitem">
-                  <span class="nav-type-num">01</span>
-                  <span class="nav-type-name">Core</span>
-                </a>
-                <a href="aura.html" class="nav-type-item" role="menuitem">
-                  <span class="nav-type-num">02</span>
-                  <span class="nav-type-name">Frame</span>
-                </a>
-                <a href="mindmaster.html" class="nav-type-item" role="menuitem">
-                  <span class="nav-type-num">03</span>
-                  <span class="nav-type-name">Void</span>
-                </a>
-              </div>
-            </li>
             <li>
-              <button
-                type="button"
-                class="cart-toggle"
-                id="cart-toggle"
-                aria-label="Open cart"
-              >
+              <button type="button" class="cart-toggle" id="cart-toggle" aria-label="Open cart">
                 <span class="cart-toggle-icon" aria-hidden="true">&#128722;</span>
                 <span class="cart-count" id="cart-count" hidden>0</span>
               </button>
@@ -135,97 +111,6 @@
                 loading="eager"
               />
             </div>
-          </div>
-        </section>
-
-        <section class="story-section story-section--quiz">
-          <div class="quiz-section-inner">
-
-            <div class="quiz-section-header">
-              <p class="story-label">The Quiz</p>
-              <h2 class="quiz-section-title">Find your type.<br>Shop with direction.</h2>
-              <p class="quiz-section-sub">
-                Every type in the brand is available to everyone — the quiz
-                just helps you figure out which one naturally fits your energy.
-                Think of it as a starting point, not a label. You can always
-                explore the rest.
-              </p>
-            </div>
-
-            <div class="quiz-steps">
-              <div class="quiz-step-card">
-                <div class="quiz-step-icon">
-                  <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-                    <circle cx="14" cy="14" r="13" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
-                    <path d="M9 14.5l3.5 3.5 6.5-7" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                </div>
-                <span class="quiz-step-num">01</span>
-                <h3 class="quiz-step-title">Answer 8 questions</h3>
-                <p class="quiz-step-desc">
-                  Quick questions about your energy, mindset, and attitude.
-                  No right or wrong — just honest answers.
-                </p>
-              </div>
-
-              <div class="quiz-step-divider" aria-hidden="true">
-                <svg width="40" height="2" viewBox="0 0 40 2"><line x1="0" y1="1" x2="40" y2="1" stroke="rgba(255,255,255,0.15)" stroke-width="1" stroke-dasharray="4 3"/></svg>
-              </div>
-
-              <div class="quiz-step-card">
-                <div class="quiz-step-icon">
-                  <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-                    <circle cx="14" cy="14" r="13" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
-                    <path d="M14 8v6l4 2" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                </div>
-                <span class="quiz-step-num">02</span>
-                <h3 class="quiz-step-title">Get your type</h3>
-                <p class="quiz-step-desc">
-                  Your result reveals the type that matches your vibe most —
-                  Core, Frame, or Void.
-                </p>
-              </div>
-
-              <div class="quiz-step-divider" aria-hidden="true">
-                <svg width="40" height="2" viewBox="0 0 40 2"><line x1="0" y1="1" x2="40" y2="1" stroke="rgba(255,255,255,0.15)" stroke-width="1" stroke-dasharray="4 3"/></svg>
-              </div>
-
-              <div class="quiz-step-card">
-                <div class="quiz-step-icon">
-                  <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-                    <circle cx="14" cy="14" r="13" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
-                    <path d="M9 11h10M9 14.5h7M9 18h5" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
-                  </svg>
-                </div>
-                <span class="quiz-step-num">03</span>
-                <h3 class="quiz-step-title">Explore your collection</h3>
-                <p class="quiz-step-desc">
-                  See the pieces built for your type first — then browse
-                  everything else. All types are open to everyone.
-                </p>
-              </div>
-            </div>
-
-            <div class="quiz-section-types">
-              <p class="quiz-types-label">Three types. All available. One just fits better.</p>
-              <div class="quiz-type-pills">
-                <span class="quiz-type-pill">Type 01 &mdash; Core</span>
-                <span class="quiz-type-pill">Type 02 &mdash; Frame</span>
-                <span class="quiz-type-pill">Type 03 &mdash; Void</span>
-              </div>
-            </div>
-
-            <div class="quiz-section-cta">
-              <a href="index.html#home-page" class="quiz-trigger story-quiz-cta">
-                Take the Quiz
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" class="quiz-cta-arrow">
-                  <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </a>
-              <p class="quiz-cta-note">Free &mdash; No account needed &mdash; Under 60 seconds</p>
-            </div>
-
           </div>
         </section>
 
@@ -432,11 +317,6 @@
             <ul>
               <li><a href="our-story.html">Our Story</a></li>
               <li><a href="products.html">All Merch</a></li>
-              <li>
-                <a href="index.html#home-page" class="quiz-trigger"
-                  >Your Type Products</a
-                >
-              </li>
             </ul>
           </div>
           <div class="footer-links">
