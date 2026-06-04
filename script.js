@@ -68,6 +68,30 @@ function initHomeMerch() {
   ) {
     TypeRareMerchCards.attachColorImageSwap(homeMerchGrid);
   }
+
+  // JS-driven infinite scroll — reliable on all mobile browsers
+  const track = homeMerchGrid.querySelector(".home-merch-track");
+  if (track) {
+    let x = 0;
+    let paused = false;
+    const speed = 0.6; // px per frame
+
+    function getHalfWidth() {
+      return track.scrollWidth / 2;
+    }
+
+    function tick() {
+      if (!paused) {
+        x -= speed;
+        const half = getHalfWidth();
+        if (Math.abs(x) >= half) x = 0;
+        track.style.transform = "translateX(" + x + "px)";
+      }
+      requestAnimationFrame(tick);
+    }
+
+    requestAnimationFrame(tick);
+  }
 }
 
 function legacyHomeCardHTML(p) {
