@@ -1,6 +1,29 @@
 "use strict";
 
 /* =====================================
+   LOADING SCREEN
+===================================== */
+
+(function () {
+  function hideLoader() {
+    const loader = document.getElementById("site-loader");
+    const content = document.getElementById("site-content");
+    if (!loader) return;
+    loader.classList.add("is-hidden");
+    if (content) content.style.opacity = "1";
+    setTimeout(function () { loader.style.display = "none"; }, 700);
+  }
+
+  if (document.readyState === "complete") {
+    hideLoader();
+  } else {
+    window.addEventListener("load", hideLoader);
+    // Fallback: force hide after 4s no matter what
+    setTimeout(hideLoader, 4000);
+  }
+})();
+
+/* =====================================
    HOME PAGE MERCH SLIDER
 ===================================== */
 
