@@ -73,20 +73,22 @@ function initHomeMerch() {
   const track = homeMerchGrid.querySelector(".home-merch-track");
   if (track) {
     let x = 0;
-    let paused = false;
-    const speed = 0.6; // px per frame
+    let halfWidth = 0;
+    const speed = 0.6;
 
-    function getHalfWidth() {
-      return track.scrollWidth / 2;
+    function measureHalf() {
+      halfWidth = track.scrollWidth / 2;
     }
 
+    // Measure after fonts/images settle
+    measureHalf();
+    window.addEventListener("load", measureHalf);
+    setTimeout(measureHalf, 500);
+
     function tick() {
-      if (!paused) {
-        x -= speed;
-        const half = getHalfWidth();
-        if (Math.abs(x) >= half) x = 0;
-        track.style.transform = "translateX(" + x + "px)";
-      }
+      x -= speed;
+      if (halfWidth > 0 && Math.abs(x) >= halfWidth) x = 0;
+      track.style.transform = "translate3d(" + x + "px,0,0)";
       requestAnimationFrame(tick);
     }
 
