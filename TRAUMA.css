@@ -1793,6 +1793,7 @@ a {
   padding: 3rem 0 5rem;
   flex: 1;
   touch-action: pan-y;
+  -webkit-overflow-scrolling: auto;
 }
 
 .home-merch-track {
@@ -1801,15 +1802,22 @@ a {
   width: max-content;
   will-change: transform;
   animation: homeMerchAutoScroll 34s linear infinite;
+  -webkit-animation: homeMerchAutoScroll 34s linear infinite;
+  pointer-events: none;
+}
+
+.home-merch-track .product-card {
+  pointer-events: auto;
 }
 
 @keyframes homeMerchAutoScroll {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@-webkit-keyframes homeMerchAutoScroll {
+  from { -webkit-transform: translateX(0); }
+  to   { -webkit-transform: translateX(-50%); }
 }
 
 .home-merch-slider .product-card {
